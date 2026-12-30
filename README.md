@@ -5,7 +5,7 @@
 Pick a task, attach a photo, and watch it get checked off and pinned to a map with your picture as the marker.
  
 <p align="center">
-  <img src="demo.gif" alt="Photo Scavenger Hunt demo: selecting a task, adding a photo, and viewing it on the map" width="300">
+  <img src="https://github.com/YourAznGurl/photo-scavenger-hunt/blob/main/Simulator%20Screen%20Recording%20-%20iPhone%2017%20Pro%20-%202026-09-07%20at%2021.21.06.gif" alt="Photo Scavenger Hunt demo: selecting a task, adding a photo, and viewing it on the map" width="300">
 </p>
  
 ## ✨ Features
